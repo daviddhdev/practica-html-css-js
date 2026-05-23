@@ -42,7 +42,7 @@ Abre `css/styles.css` y dale estilos a la página.
 
 Debería quedar algo así:
 
-![resultado](https://imgur.com/a/OXGPEiN)
+![resultado](https://i.imgur.com/MxHCF1J.png)
 
 **Objetivo visual**: que se parezca a la pantalla de login de Netflix.
 - Fondo oscuro con imagen
