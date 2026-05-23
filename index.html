@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Streamflix</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+
+    <!-- Imagen de fondo -->
+    <div class="background-overlay"></div>
+
+    <!-- Cabecera con logo -->
+    <header class="header">
+      <div class="logo">STREAMFLIX</div>
+    </header>
+
+    <!-- Contenedor principal centrado -->
+    <main class="main">
+      <div class="login-box">
+
+        <h1 class="login-title">Iniciar sesión</h1>
+
+        <form class="login-form" id="loginForm">
+
+          <div class="input-group">
+            <input
+              type="email"
+              id="email"
+              class="input-field"
+              placeholder="Correo electrónico"
+            />
+          </div>
+
+          <div class="input-group">
+            <input
+              type="password"
+              id="password"
+              class="input-field"
+              placeholder="Contraseña"
+            />
+          </div>
+
+          <!-- Aquí aparecerán los mensajes de error -->
+          <p class="error-message" id="errorMessage"></p>
+
+          <button type="submit" class="btn-login">Iniciar sesión</button>
+
+        </form>
+
+        <p class="register-text">
+          ¿Eres nuevo en Streamflix?
+          <a href="#" class="register-link">Regístrate ahora</a>
+        </p>
+
+      </div>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

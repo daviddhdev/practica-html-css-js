@@ -1,0 +1,140 @@
+/* =============================================
+   VARIABLES Y RESET
+   ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-rojo: #e50914;
+    --color-rojo-hover: #f6121d;
+    --color-fondo: #000000;
+    --color-caja: rgba(0, 0, 0, 0.75);
+    --color-texto: #ffffff;
+    --color-gris: #8c8c8c;
+    --color-input-bg: #333333;
+    --color-input-text: #ffffff;
+    --color-error: #e87c03;
+    --fuente-principal: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* =============================================
+   BASE
+   ============================================= */
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    min-height: 100vh;
+}
+
+/* =============================================
+   FONDO CON IMAGEN Y CAPA OSCURA
+   ============================================= */
+
+.background-overlay {
+    position: fixed;
+    inset: 0; /* equivale a top/right/bottom/left: 0 */
+    background-image: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1920&q=80");
+    background-size: cover;
+    background-position: center;
+    /* Capa semitransparente encima de la imagen */
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken;
+    z-index: -1;
+}
+
+/* =============================================
+   CABECERA
+   ============================================= */
+
+.header {
+
+}
+
+.logo {
+
+}
+
+/* =============================================
+   CONTENEDOR PRINCIPAL
+   ============================================= */
+
+.main {
+    min-height: calc(100vh - 96px); /* descuenta la cabecera */
+}
+
+/* =============================================
+   CAJA DE LOGIN
+   ============================================= */
+
+.login-box {
+
+}
+
+.login-title {
+
+}
+
+/* =============================================
+   FORMULARIO
+   ============================================= */
+
+.login-form {
+
+
+.input-group {
+
+}
+
+.input-field {
+
+}
+
+.input-field::placeholder {
+
+}
+
+.input-field:focus {
+
+}
+
+/* =============================================
+   MENSAJE DE ERROR
+   ============================================= */
+
+.error-message {
+
+}
+
+/* =============================================
+   BOTÓN
+   ============================================= */
+
+.btn-login {
+
+}
+
+.btn-login:hover {
+
+}
+
+/* =============================================
+   TEXTO DE REGISTRO
+   ============================================= */
+
+.register-text {
+
+}
+
+.register-link {
+
+}
+
+.register-link:hover {
+
+}
